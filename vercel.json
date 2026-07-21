@@ -1,3 +1,23 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/sitemap1.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    }
+  ]
 }
+
