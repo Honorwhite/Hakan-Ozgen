@@ -1446,7 +1446,8 @@
     /* pricing page responsive end */
     /* service page responsive start */
     .service-categories {
-        grid-template-columns: 31% 31% 31%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
     }
 
     .category-details {
@@ -1454,7 +1455,7 @@
     }
 
     .category-box {
-        width: 291px;
+        width: 100%;
         margin: 0 auto;
     }
 
