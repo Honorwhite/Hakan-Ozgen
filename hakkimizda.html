@@ -3,6 +3,7 @@
 
 <head>
     <link rel="canonical" href="https://hakanozgen.com/hakkimizda">
+    <link rel="alternate" type="text/markdown" title="Op. Dr. Hakan Özgen - AI Bilgi Özeti" href="https://hakanozgen.com/llms.txt">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
@@ -81,9 +82,14 @@
     {
         "@context": "https://schema.org",
         "@type": "Physician",
+        "@id": "https://hakanozgen.com/#physician",
         "name": "Op. Dr. Hakan Özgen",
-        "url": "https://hakanozgen.com/",
+        "url": "https://hakanozgen.com/hakan_ozgen",
         "telephone": "+905551022390",
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Çukurova Üniversitesi Tıp Fakültesi"
+        },
         "worksFor": {
             "@id": "https://hakanozgen.com/#organization"
         },
@@ -95,23 +101,28 @@
             "postalCode": "01120",
             "addressCountry": "TR"
         },
+        "knowsAbout": [
+            "Varis Tedavisi",
+            "Köpük Skleroterapi",
+            "Lazer Varis Tedavisi",
+            "Lipödem Tedavisi",
+            "Endolift Lazer",
+            "Fraksiyonel CO2 Lazer",
+            "Doğal Mimik Botoksu",
+            "Dental Anestezi ile Dudak Dolgusu",
+            "Kanülle Kaş Dolgusu",
+            "Bacak Estetiği"
+        ],
         "availableService": [
-            {
-                "@type": "MedicalProcedure",
-                "name": "Adana Varis Tedavisi"
-            },
-            {
-                "@type": "MedicalProcedure",
-                "name": "Adana Lazer Varis Tedavisi"
-            },
-            {
-                "@type": "MedicalProcedure",
-                "name": "Adana Endolift Lazer ile Yüz Gençleştirme"
-            },
-            {
-                "@type": "MedicalProcedure",
-                "name": "Adana Köpük Varis Tedavisi"
-            }
+            { "@type": "MedicalProcedure", "name": "Adana Varis Tedavisi" },
+            { "@type": "MedicalProcedure", "name": "Adana Lazer Varis Tedavisi" },
+            { "@type": "MedicalProcedure", "name": "Adana Köpük Varis Tedavisi" },
+            { "@type": "MedicalProcedure", "name": "Adana Endolift Lazer ile Yüz Gençleştirme" },
+            { "@type": "MedicalProcedure", "name": "Adana Fraksiyonel CO2 Lazer Tedavisi" },
+            { "@type": "MedicalProcedure", "name": "Adana Botoks Tedavisi" },
+            { "@type": "MedicalProcedure", "name": "Adana Yüz ve Dudak Dolgusu" },
+            { "@type": "MedicalProcedure", "name": "Adana Bacak Estetiği" },
+            { "@type": "MedicalProcedure", "name": "Adana Lipödem Tedavisi" }
         ]
     }
     </script>
